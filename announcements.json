@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Convocation Date Announced",
+    "message": "The 2026 Convocation Ceremony is confirmed for March 15, 2027 at the University Auditorium.",
+    "date": "2026-11-28",
+    "type": "important",
+    "icon": "calendar"
+  },
+  {
+    "id": 2,
+    "title": "Robe Collection Opens",
+    "message": "Graduation robe collection begins from February 20, 2027. Visit the Student Services Center.",
+    "date": "2026-11-25",
+    "type": "info",
+    "icon": "robe"
+  },
+  {
+    "id": 3,
+    "title": "Guest Pass Reminder",
+    "message": "Last date to request guest passes is March 1, 2027. Maximum 2 guests per graduate.",
+    "date": "2026-11-22",
+    "type": "warning",
+    "icon": "users"
+  },
+  {
+    "id": 4,
+    "title": "Photography Services",
+    "message": "Professional photography will be available on convocation day. Pre-book your package online.",
+    "date": "2026-11-20",
+    "type": "info",
+    "icon": "camera"
+  },
+  {
+    "id": 5,
+    "title": "Venue Directions Updated",
+    "message": "Updated parking and transport information is now available. Check the ceremony guide section.",
+    "date": "2026-11-18",
+    "type": "info",
+    "icon": "map"
+  },
+  {
+    "id": 6,
+    "title": "Degree Verification",
+    "message": "All graduates must verify their degree details before February 15, 2027 to avoid delays.",
+    "date": "2026-11-15",
+    "type": "warning",
+    "icon": "alert"
+  }
+]
