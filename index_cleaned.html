@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CONVOCA - Official Convocation Portal for graduates. Register, customize your academic robe, request guest passes, allocate seating, and prepare for your graduation ceremony.">
+    <meta name="keywords" content="convocation, graduation, ceremony, university, portal, CSE326">
+    <meta name="author" content="CONVOCA University Portal">
+    <meta property="og:title" content="CONVOCA | Convocation Portal">
+    <meta property="og:description" content="Celebrate your achievement. Register and prepare for your convocation ceremony.">
+    <meta property="og:type" content="website">
+    <title>CONVOCA | Convocation Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    
+    <header class="topbar" role="banner">
+        <div class="brand">
+            <div class="brand-icon" aria-hidden="true">
+                
+                <svg viewBox="0 0 36 36" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="18 5 33 12 18 19 3 12 18 5"></polygon>
+                    <path d="M9 15.5v7.5c0 2.5 4 5 9 5s9-2.5 9-5v-7.5"></path>
+                    <line x1="33" y1="12" x2="33" y2="23"></line>
+                </svg>
+            </div>
+            <div class="brand-info">
+                <h1>CONVOCA</h1>
+                <p>Celebrating achievements, welcoming new beginnings</p>
+            </div>
+        </div>
+
+        <div class="topbar-actions">
+            <button type="button" class="icon-btn" id="shortcuts-btn" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+            </button>
+
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode">
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+
+            <div class="profile">
+                <div class="profile-avatar" id="profile-avatar" aria-hidden="true">G</div>
+                <div class="profile-meta">
+                    <p class="profile-name" id="profile-name">Graduate</p>
+                    <p class="profile-label" id="profile-label">Student Portal</p>
+                </div>
+            </div>
+
+            <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    
+    <div class="sidebar-overlay" id="sidebar-overlay" aria-hidden="true"></div>
+    <aside class="sidebar" id="sidebar" role="navigation" aria-label="Main navigation">
+        <nav class="sidebar-nav">
+            <div class="nav-group">
+                <p class="nav-label">OVERVIEW</p>
+                <a href="#dashboard" class="nav-link active" data-section="dashboard" id="nav-dashboard">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+            <div class="nav-group">
+                <p class="nav-label">CONVOCATION</p>
+                <a href="#registration" class="nav-link" data-section="registration" id="nav-registration">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                        <path d="M9 14l2 2 4-4"></path>
+                    </svg>
+                    <span>Registration</span>
+                </a>
+                <a href="#robecollection" class="nav-link" data-section="robecollection" id="nav-robecollection">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                    <span>Robe Collection</span>
+                </a>
+                <a href="#guestpasses" class="nav-link" data-section="guestpasses" id="nav-guestpasses">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <span>Guest Passes</span>
+                </a>
+                <a href="#ceremonyguide" class="nav-link" data-section="ceremonyguide" id="nav-ceremonyguide">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    <span>Ceremony Guide</span>
+                </a>
+                <a href="#myapplication" class="nav-link" data-section="myapplication" id="nav-myapplication">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <span>My Application</span>
+                </a>
+            </div>
+        </nav>
+
+        <div class="sidebar-note">
+            <p class="note-label">PORTAL STATUS</p>
+            <h3>Convocation 2027</h3>
+            <p id="sidebar-progress-text">Complete all 4 steps to generate your official Digital Convocation Pass.</p>
+        </div>
+    </aside>
+
+    
+    <main class="main-content" id="main-content" role="main">
+
+        
+        <section class="portal-section visible" id="dashboard">
+            
+            <div class="page-heading">
+                <p class="eyebrow">STUDENT PORTAL</p>
+                <h2><span id="greeting-text">Welcome back, Graduate.</span></h2>
+                <p>Everything you need to prepare for your convocation ceremony on <time datetime="2027-03-15">March 15, 2027</time>, all in one place.</p>
+            </div>
+
+            
+            <div class="hero">
+                <div class="hero-particles" aria-hidden="true">
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                    <span class="particle"></span>
+                </div>
+                <div class="hero-content">
+                    <p class="hero-tag">YOUR NEXT CHAPTER</p>
+                    <h2>Your achievement.<br><span id="hero-typed-word">Your moment.</span><span class="typing-cursor" aria-hidden="true"></span></h2>
+                    <p>Celebrate years of dedication and prepare seamlessly for your academic conferral ceremony with CONVOCA.</p>
+                    <div class="hero-actions">
+                        <a href="#registration" class="hero-button" id="hero-register-btn">Begin Registration</a>
+                        <a href="#myapplication" class="hero-secondary-btn">View Pass Preview</a>
+                    </div>
+                </div>
+                <div class="hero-bottom">
+                    <span>THE CLASS OF ACHIEVERS</span>
+                    <span>CONVOCATION · 2027</span>
+                </div>
+            </div>
+
+            
+            <section class="countdown-section" id="countdown" aria-labelledby="countdown-heading">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">LIVE TIMER</p>
+                        <h2 class="countdown-heading" id="countdown-heading">Countdown to Convocation</h2>
+                    </div>
+                    <span class="countdown-date-pill" id="countdown-status-note">March 15, 2027 · 10:00 AM</span>
+                </div>
+                <div class="countdown-grid">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="countdown-days">--</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="countdown-hours">--</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="countdown-minutes">--</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="countdown-seconds">--</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+            </section>
+
+            
+            <section class="announcements-section" id="announcements" aria-labelledby="announcements-heading">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">UPDATES &amp; NOTICES</p>
+                        <h2 id="announcements-heading">Latest Announcements</h2>
+                    </div>
+                    <span class="announcement-counter" id="announcement-count">Loading...</span>
+                </div>
+
+                <div class="announcements-toolbar">
+                    <div class="filter-pills" role="group" aria-label="Filter announcements by category">
+                        <button type="button" class="filter-pill active" data-filter="all">All</button>
+                        <button type="button" class="filter-pill" data-filter="important">Important</button>
+                        <button type="button" class="filter-pill" data-filter="warning">Reminders</button>
+                        <button type="button" class="filter-pill" data-filter="info">Notices</button>
+                    </div>
+                    <div class="search-box">
+                        <label for="announcement-search" class="sr-only">Search announcements</label>
+                        <input type="search" id="announcement-search" placeholder="Search notices..." autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="announcement-list" id="announcement-list" aria-live="polite">
+                    <div class="announcement-skeleton" aria-hidden="true"></div>
+                    <div class="announcement-skeleton" aria-hidden="true"></div>
+                    <div class="announcement-skeleton" aria-hidden="true"></div>
+                </div>
+            </section>
+
+            
+            <section class="overview-section" id="overview">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR JOURNEY</p>
+                        <h2>Convocation Overview</h2>
+                    </div>
+                    <a href="#myapplication" class="text-link" id="overview-view-app-link">View application &rarr;</a>
+                </div>
+
+                <div class="overview-cards">
+                    <article class="overview-card">
+                        <div class="card-top">
+                            <span class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                                    <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                                    <path d="M9 14l2 2 4-4"></path>
+                                </svg>
+                            </span>
+                            <span class="status status-pending" id="card-status-reg">Not Started</span>
+                        </div>
+                        <h3>Registration</h3>
+                        <p>Complete your registration and confirm your academic graduation details.</p>
+                        <a href="#registration" class="card-link" id="card-link-reg">Manage Registration &rarr;</a>
+                    </article>
+
+                    <article class="overview-card">
+                        <div class="card-top">
+                            <span class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                                </svg>
+                            </span>
+                            <span class="status status-review" id="card-status-robe">Pending</span>
+                        </div>
+                        <h3>Robe Collection</h3>
+                        <p>Select your robe size, choose faculty trim, and review collection details.</p>
+                        <a href="#robecollection" class="card-link" id="card-link-robe">Manage Robe &rarr;</a>
+                    </article>
+
+                    <article class="overview-card">
+                        <div class="card-top">
+                            <span class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </span>
+                            <span class="status status-neutral" id="card-status-guests">0 / 2 Requested</span>
+                        </div>
+                        <h3>Guest Passes</h3>
+                        <p>Arrange invitations and preferred seating zones for family members.</p>
+                        <a href="#guestpasses" class="card-link" id="card-link-guest">Manage Guests &rarr;</a>
+                    </article>
+                </div>
+            </section>
+
+            
+            <div class="bottom-grid">
+                <section class="panel ceremony-panel" id="ceremony-info-panel">
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">EVENT DETAILS</p>
+                            <h2>Ceremony Information</h2>
+                        </div>
+                    </div>
+
+                    <div class="ceremony-grid">
+                        <div class="ceremony-item">
+                            <p class="info-label">DATE</p>
+                            <h3><time datetime="2027-03-15">March 15, 2027</time></h3>
+                        </div>
+                        <div class="ceremony-item">
+                            <p class="info-label">VENUE</p>
+                            <h3>University Auditorium</h3>
+                        </div>
+                        <div class="ceremony-item">
+                            <p class="info-label">REPORTING</p>
+                            <h3><time datetime="08:00">8:00 AM</time></h3>
+                        </div>
+                    </div>
+
+                    <div class="schedule-controls">
+                        <p class="schedule-hint">Click any event row to bookmark it to your personal itinerary:</p>
+                        <div class="filter-pills small" id="schedule-filter-bar" role="group" aria-label="Filter schedule by venue">
+                            <button type="button" class="filter-pill active" data-venue-filter="all">All</button>
+                            <button type="button" class="filter-pill" data-venue-filter="Auditorium">Auditorium</button>
+                            <button type="button" class="filter-pill" data-venue-filter="Campus">Campus / Gate</button>
+                        </div>
+                    </div>
+
+                    <div class="schedule-table-container">
+                        <table class="schedule-table" id="schedule-table">
+                            <caption>Tentative Ceremony Schedule (<span id="saved-itinerary-count">0</span> bookmarked)</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Time</th>
+                                    <th scope="col">Event</th>
+                                    <th scope="col">Venue</th>
+                                    <th scope="col">Itinerary</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-schedule-id="sched-1" data-venue-cat="Campus" tabindex="0">
+                                    <td><time datetime="08:00">8:00 <abbr title="Ante Meridiem">AM</abbr></time></td>
+                                    <td>Registration &amp; Check-in</td>
+                                    <td>Main Gate</td>
+                                    <td><span class="itinerary-tag">+ Save</span></td>
+                                </tr>
+                                <tr data-schedule-id="sched-2" data-venue-cat="Campus" tabindex="0">
+                                    <td><time datetime="09:30">9:30 AM</time></td>
+                                    <td>Academic Procession</td>
+                                    <td>Central Avenue</td>
+                                    <td><span class="itinerary-tag">+ Save</span></td>
+                                </tr>
+                                <tr data-schedule-id="sched-3" data-venue-cat="Auditorium" tabindex="0">
+                                    <td><time datetime="10:00">10:00 AM</time></td>
+                                    <td>Opening Ceremony</td>
+                                    <td>Auditorium</td>
+                                    <td><span class="itinerary-tag">+ Save</span></td>
+                                </tr>
+                                <tr data-schedule-id="sched-4" data-venue-cat="Auditorium" tabindex="0">
+                                    <td><time datetime="11:00">11:00 AM</time></td>
+                                    <td>Degree Conferral</td>
+                                    <td>Auditorium</td>
+                                    <td><span class="itinerary-tag">+ Save</span></td>
+                                </tr>
+                                <tr data-schedule-id="sched-5" data-venue-cat="Campus" tabindex="0">
+                                    <td><time datetime="12:30">12:30 <abbr title="Post Meridiem">PM</abbr></time></td>
+                                    <td>Group Photography</td>
+                                    <td>Campus Grounds</td>
+                                    <td><span class="itinerary-tag">+ Save</span></td>
+                                </tr>
+                                <tr data-schedule-id="sched-6" data-venue-cat="Campus" tabindex="0">
+                                    <td><time datetime="13:30">1:30 PM</time></td>
+                                    <td>Celebration Lunch</td>
+                                    <td>Banquet Hall</td>
+                                    <td><span class="itinerary-tag">+ Save</span></td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="4"><small>All timings are in <abbr title="Indian Standard Time">IST</abbr>. Gates close 15 minutes before procession.</small></td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+                    <div class="reminder">
+                        <div>
+                            <h3>Important Reminder</h3>
+                            <p><strong>Note:</strong> Complete your registration, collect your robe and keep your university <abbr title="Identification">ID</abbr> ready for the ceremony.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="panel application-panel" id="overview-application-panel">
+                    <p class="eyebrow">YOUR PROGRESS</p>
+                    <h2>My Application</h2>
+                    <div class="progress-content">
+                        <div class="progress-circle">
+                            <svg class="progress-ring" width="120" height="120" viewBox="0 0 120 120" aria-label="Progress circle indicator">
+                                <circle class="progress-ring-bg" cx="60" cy="60" r="52"></circle>
+                                <circle class="progress-ring-fill" id="progress-ring-fill" cx="60" cy="60" r="52"></circle>
+                            </svg>
+                            <div class="progress-inner">
+                                <span id="progress-percentage-display">0%</span>
+                            </div>
+                        </div>
+                        <div class="progress-details">
+                            <span class="status status-pending" id="dashboard-app-status">Not Started</span>
+                            <p id="dashboard-app-message">Complete all four convocation steps to unlock your official Digital Convocation Pass.</p>
+                        </div>
+                    </div>
+                    <div class="progress-track" id="progress-track" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Overall application completion">
+                        <div class="progress-fill" id="dashboard-progress-fill"></div>
+                    </div>
+                    <div class="progress-footer">
+                        <span id="steps-completed-label">0 of 4 steps completed</span>
+                        <a href="#myapplication" class="dark-button" id="overview-view-app-btn">View Application &rarr;</a>
+                    </div>
+                </section>
+            </div>
+
+            
+            <section class="quick-actions" id="quick-actions">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">SHORTCUTS</p>
+                        <h2>Quick Actions</h2>
+                    </div>
+                </div>
+                <div class="action-grid">
+                    <a href="#registration" class="action-card" id="quick-act-reg">
+                        <span>Register Now</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#robecollection" class="action-card" id="quick-act-robe">
+                        <span>Select Robe Size</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#guestpasses" class="action-card" id="quick-act-guests">
+                        <span>Request Guest Passes</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#myapplication" class="action-card" id="quick-act-app">
+                        <span>View Digital Pass</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </section>
+
+            
+            <section class="media-section" id="media">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">MULTIMEDIA</p>
+                        <h2>Convocation Media</h2>
+                    </div>
+                </div>
+                <div class="media-grid">
+                    
+                    <div class="form-card media-card">
+                        <div class="form-card-heading media-header-row">
+                            <div>
+                                <h3>University Anthem</h3>
+                                <p>Listen to our ceremonial processional march</p>
+                            </div>
+                            <span class="status status-neutral" id="audio-status-badge">Ready</span>
+                        </div>
+                        <div class="audio-player" id="audio-player">
+                            <audio id="audio-element" preload="metadata">
+                                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                                Your browser does not support the audio element.
+                            </audio>
+                            <div class="audio-main-controls">
+                                <button type="button" class="audio-play-btn" id="audio-play-btn" aria-label="Play audio">
+                                    <svg class="play-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                        <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                                    </svg>
+                                    <svg class="pause-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                        <rect x="6" y="4" width="4" height="16"></rect>
+                                        <rect x="14" y="4" width="4" height="16"></rect>
+                                    </svg>
+                                </button>
+                                <div class="audio-progress" id="audio-progress-container" role="slider" aria-label="Audio seek bar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                    <div class="audio-progress-bar" id="audio-progress-bar"></div>
+                                </div>
+                                <span class="audio-time" id="audio-time">0:00 / 0:00</span>
+                            </div>
+                            <div class="audio-extra-controls">
+                                <div class="volume-control">
+                                    <button type="button" class="mini-control-btn" id="audio-mute-btn" aria-label="Mute or unmute audio">🔊</button>
+                                    <label for="audio-volume" class="sr-only">Audio Volume</label>
+                                    <input type="range" id="audio-volume" min="0" max="1" step="0.05" value="0.8">
+                                </div>
+                                <div class="speed-control">
+                                    <label for="audio-speed">Speed:</label>
+                                    <select id="audio-speed" aria-label="Playback speed">
+                                        <option value="1" selected>1.0x</option>
+                                        <option value="1.25">1.25x</option>
+                                        <option value="1.5">1.5x</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-card media-card">
+                        <div class="form-card-heading media-header-row">
+                            <div>
+                                <h3>Campus Glimpse &amp; Briefing</h3>
+                                <p>Convocation auditorium &amp; campus preview</p>
+                            </div>
+                            <span class="status status-neutral" id="video-status-badge">Preview</span>
+                        </div>
+                        <div class="video-container">
+                            <video id="campus-video" poster="lpu-campus.webp" controls preload="metadata">
+                                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4" type="video/mp4">
+                                Your browser does not support HTML5 video playback.
+                            </video>
+                        </div>
+                        <details class="media-transcript">
+                            <summary>Read Video Briefing Summary</summary>
+                            <p>Welcome to the Shanti Devi Mittal Auditorium. Graduates assemble at 8:00 AM along Central Avenue for academic robing and procession briefing prior to the 10:00 AM ceremonial entrance.</p>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        
+        <section class="portal-section" id="registration">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STEP 01</p>
+                    <h2>Graduate Registration</h2>
+                    <p class="section-description">Confirm your academic details with live RegExp validation to begin your convocation journey.</p>
+                </div>
+                <div class="section-toolbar">
+                    <button type="button" class="secondary-button" id="fill-sample-btn">Fill Sample Data</button>
+                    <button type="button" class="ghost-button" id="clear-form-btn">Clear</button>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div class="form-card-heading media-header-row">
+                    <div>
+                        <h3>Student Information</h3>
+                        <p>Please provide your personal and academic details below.</p>
+                    </div>
+                    <span class="honours-badge" id="cgpa-honours-badge" aria-live="polite">Enter CGPA to check Honours</span>
+                </div>
+
+                
+                <datalist id="programme-list">
+                    <option value="B.Tech Computer Science and Engineering"></option>
+                    <option value="B.Tech Information Technology"></option>
+                    <option value="B.Tech Electronics and Communication"></option>
+                    <option value="B.Tech Mechanical Engineering"></option>
+                    <option value="B.Sc Biotechnology"></option>
+                    <option value="Master of Business Administration"></option>
+                    <option value="Bachelor of Design"></option>
+                    <option value="B.Com (Hons)"></option>
+                </datalist>
+
+                <form id="registration-form" novalidate>
+                    <div class="form-grid">
+                        <div class="form-field">
+                            <label for="studentname">Full Name</label>
+                            <input type="text" id="studentname" name="studentname" placeholder="Enter your full name" minlength="2" maxlength="50" required aria-describedby="error-studentname" autocomplete="name">
+                            <span class="field-error" id="error-studentname" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="registrationnumber">Registration Number</label>
+                            <input type="text" id="registrationnumber" name="registrationnumber" pattern="[A-Za-z0-9]{5,15}" placeholder="e.g. 12203456" required aria-describedby="error-registrationnumber">
+                            <span class="field-error" id="error-registrationnumber" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="programme">Programme</label>
+                            <input type="text" id="programme" name="programme" list="programme-list" placeholder="e.g. B.Tech Computer Science and Engineering" required aria-describedby="error-programme">
+                            <span class="field-error" id="error-programme" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="Section">School / Section</label>
+                            <input type="text" id="Section" name="Section" placeholder="e.g. School of Computer Science / K22CS" required aria-describedby="error-Section">
+                            <span class="field-error" id="error-Section" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="graduationyear">Graduation Year</label>
+                            <input type="number" id="graduationyear" name="graduationyear" placeholder="e.g. 2027" min="2020" max="2039" required aria-describedby="error-graduationyear">
+                            <span class="field-error" id="error-graduationyear" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="student@university.edu" required aria-describedby="error-email" autocomplete="email">
+                            <span class="field-error" id="error-email" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required aria-describedby="error-phone" autocomplete="tel">
+                            <span class="field-error" id="error-phone" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="degree">Degree Details</label>
+                            <input type="text" id="degree" name="degree" placeholder="e.g. Bachelor of Technology (Honours)" required aria-describedby="error-degree">
+                            <span class="field-error" id="error-degree" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cgpa">Final <abbr title="Cumulative Grade Point Average">CGPA</abbr></label>
+                            <input type="number" id="cgpa" name="cgpa" placeholder="e.g. 8.75" min="0" max="10" step="0.01" required aria-describedby="error-cgpa">
+                            <span class="field-error" id="error-cgpa" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="birthdate">Date of Birth</label>
+                            <input type="date" id="birthdate" name="birthdate" required aria-describedby="error-birthdate">
+                            <span class="field-error" id="error-birthdate" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-field attendance-field">
+                        <label for="attendance">Attendance Confirmation</label>
+                        <div class="attendance-option">
+                            <input type="checkbox" id="attendance" name="attendance" required aria-describedby="error-attendance">
+                            <label for="attendance">I confirm that I will attend the convocation ceremony in person.</label>
+                        </div>
+                        <span class="field-error" id="error-attendance" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-footer">
+                        <p><em>Make sure all details are accurate before continuing. Official degree certificates will reflect this data.</em></p>
+                        <button type="submit" class="primary-button" id="beginregistration">Save Registration</button>
+                    </div>
+                </form>
+                <p id="registrationmessage" aria-live="polite"></p>
+            </div>
+        </section>
+
+        
+        <section class="portal-section" id="robecollection">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STEP 02</p>
+                    <h2>Robe Collection</h2>
+                    <p class="section-description">Customize your academic regalia, choose your faculty hood trim, and reserve your size.</p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div class="form-card-heading">
+                    <h3>Interactive Graduation Regalia</h3>
+                    <p>Select your size and faculty stole trim to preview your academic attire.</p>
+                </div>
+
+                <div class="robe-details">
+                    <div class="robe-placeholder">
+                        <p>CONVOCATION REGALIA</p>
+                        <h3 id="robe-preview-title">Size M · Engineering Gold</h3>
+
+                        
+                        <figure class="robe-figure">
+                            <svg id="robe-svg" viewBox="0 0 220 230" width="190" height="200" role="img" aria-label="Interactive Graduation Robe Preview">
+                                
+                                <polygon points="110,16 172,38 110,60 48,38" fill="#142B49" stroke="#D5AA63" stroke-width="2"></polygon>
+                                <rect x="82" y="50" width="56" height="16" rx="4" fill="#1B365D"></rect>
+                                
+                                <line x1="110" y1="38" x2="158" y2="46" stroke="#D5AA63" stroke-width="2.5"></line>
+                                <line x1="158" y1="46" x2="158" y2="78" stroke="#D5AA63" stroke-width="2.5"></line>
+                                <circle cx="158" cy="82" r="4.5" fill="#D5AA63"></circle>
+
+                                
+                                <path d="M62,78 L158,78 L186,158 L160,166 L146,118 L146,212 L74,212 L74,118 L60,166 L34,158 Z" fill="#142B49" stroke="#0E1F36" stroke-width="2"></path>
+                                
+                                <path id="robe-stole-path" d="M84,78 L110,136 L136,78 L124,78 L110,110 L96,78 Z" fill="#D5AA63"></path>
+                                <path id="robe-trim-left" d="M84,78 L78,195 L90,195 L95,94 Z" fill="#D5AA63" opacity="0.92"></path>
+                                <path id="robe-trim-right" d="M136,78 L142,195 L130,195 L125,94 Z" fill="#D5AA63" opacity="0.92"></path>
+                                
+                                <circle cx="110" cy="158" r="16" fill="#FFFCF6" stroke="#D5AA63" stroke-width="2"></circle>
+                                <text id="robe-svg-size-text" x="110" y="163" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#142B49">M</text>
+                            </svg>
+                            <figcaption><small id="robe-measurements">Height: 5'6" – 5'9" · Chest: 38"–40"</small></figcaption>
+                        </figure>
+                    </div>
+
+                    <div class="robe-selection">
+                        <div class="form-field">
+                            <label for="robesize">Robe Size</label>
+                            <select id="robesize" name="robesize">
+                                <option value="S">Small (Height: 5'2" – 5'5")</option>
+                                <option value="M" selected>Medium (Height: 5'6" – 5'9")</option>
+                                <option value="L">Large (Height: 5'10" – 6'1")</option>
+                                <option value="XL">Extra Large (Height: 6'2"+)</option>
+                            </select>
+                        </div>
+
+                        <fieldset class="trim-fieldset">
+                            <legend>Faculty Hood Trim</legend>
+                            <div class="trim-options">
+                                <label class="trim-option">
+                                    <input type="radio" name="robetrim" value="#D5AA63" data-trim-name="Engineering Gold" checked>
+                                    <span class="trim-swatch" style="background:#D5AA63;"></span>
+                                    <span>Engineering Gold</span>
+                                </label>
+                                <label class="trim-option">
+                                    <input type="radio" name="robetrim" value="#2E7D5B" data-trim-name="Sciences Emerald">
+                                    <span class="trim-swatch" style="background:#2E7D5B;"></span>
+                                    <span>Sciences Emerald</span>
+                                </label>
+                                <label class="trim-option">
+                                    <input type="radio" name="robetrim" value="#3B6EA5" data-trim-name="Management Azure">
+                                    <span class="trim-swatch" style="background:#3B6EA5;"></span>
+                                    <span>Management Azure</span>
+                                </label>
+                                <label class="trim-option">
+                                    <input type="radio" name="robetrim" value="#A44D3B" data-trim-name="Arts Crimson">
+                                    <span class="trim-swatch" style="background:#A44D3B;"></span>
+                                    <span>Arts Crimson</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="deposit-card">
+                            <span>Security Deposit</span>
+                            <h3>₹2,000</h3>
+                            <p>Subject to university collection and return guidelines. Fully refundable upon returning regalia in sound condition.</p>
+                        </div>
+
+                        <details class="ceremony-details" id="robe-policy-details">
+                            <summary><strong>View Robe Care &amp; Collection Guidelines</strong></summary>
+                            <p>Robes must be collected from the Student Services Center counter between 9:00 <abbr title="Ante Meridiem">AM</abbr> and 4:00 <abbr title="Post Meridiem">PM</abbr> with your student ID card. Robes must be returned within 3 days post-ceremony for full deposit refund.</p>
+                        </details>
+
+                        <button type="button" class="primary-button" id="continuerobe">Confirm Robe Selection</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="portal-section" id="guestpasses">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STEP 03</p>
+                    <h2>Guest Passes</h2>
+                    <p class="section-description">Invite your family members and assign seating zones using interactive Drag &amp; Drop.</p>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div class="form-card-heading">
+                    <h3>Guest Invitations</h3>
+                    <p>You can request a maximum of two guest passes.</p>
+                </div>
+
+                <div class="guest-options">
+                    <div class="guest-option" data-guest-slot="1">
+                        <span>GUEST 01</span>
+                        <h3>First Invitation</h3>
+                        <p>One invitation for your primary ceremony guest (Reserved seat).</p>
+                    </div>
+                    <div class="guest-option" data-guest-slot="2">
+                        <span>GUEST 02</span>
+                        <h3>Second Invitation</h3>
+                        <p>One additional invitation for your accompanying family member.</p>
+                    </div>
+                </div>
+
+                <div class="form-field guest-select">
+                    <label for="guestcount">Number of Guest Passes</label>
+                    <select id="guestcount" name="guestcount">
+                        <option value="0">No guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                    </select>
+                </div>
+
+                
+                <div class="guest-names-container" id="guest-names-container" aria-live="polite"></div>
+
+                <div class="form-footer">
+                    <p>Guest entry is strictly subject to security checks and valid photo identification.</p>
+                    <button type="button" class="primary-button" id="continueguests">Confirm Guest Passes</button>
+                </div>
+
+                
+                <div class="drag-drop-section" id="drag-drop-section">
+                    <div class="form-card-heading media-header-row">
+                        <div>
+                            <h3>Seating Preference</h3>
+                            <p>Drag badges (or use quick-assign buttons) to place yourself and your guests into preferred auditorium zones.</p>
+                        </div>
+                        <button type="button" class="ghost-button" id="reset-seating-btn">Reset Zones</button>
+                    </div>
+
+                    <div class="drop-zone pool-zone" id="zone-pool" data-zone="pool" data-zone-name="Unassigned Pool">
+                        <div class="zone-title-bar">
+                            <p>Waiting Area / Badge Pool</p>
+                            <small>Drag badges from here into any auditorium zone below</small>
+                        </div>
+                        <div class="drag-items" id="drag-items">
+                            <div class="drag-item" draggable="true" data-guest-id="self" id="drag-self">
+                                <div class="drag-item-label">
+                                    <span class="drag-handle" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="9" cy="6" r="1.5"></circle>
+                                            <circle cx="15" cy="6" r="1.5"></circle>
+                                            <circle cx="9" cy="12" r="1.5"></circle>
+                                            <circle cx="15" cy="12" r="1.5"></circle>
+                                            <circle cx="9" cy="18" r="1.5"></circle>
+                                            <circle cx="15" cy="18" r="1.5"></circle>
+                                        </svg>
+                                    </span>
+                                    <span>🎓 You (Graduate)</span>
+                                </div>
+                                <div class="zone-quick-actions" aria-label="Keyboard seating assignment for Graduate">
+                                    <button type="button" class="zone-move-btn" data-move-to="front" title="Move to Front">F</button>
+                                    <button type="button" class="zone-move-btn" data-move-to="middle" title="Move to Middle">M</button>
+                                    <button type="button" class="zone-move-btn" data-move-to="back" title="Move to Back">B</button>
+                                </div>
+                            </div>
+
+                            <div class="drag-item" draggable="true" data-guest-id="guest1" id="drag-guest1">
+                                <div class="drag-item-label">
+                                    <span class="drag-handle" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="9" cy="6" r="1.5"></circle>
+                                            <circle cx="15" cy="6" r="1.5"></circle>
+                                            <circle cx="9" cy="12" r="1.5"></circle>
+                                            <circle cx="15" cy="12" r="1.5"></circle>
+                                            <circle cx="9" cy="18" r="1.5"></circle>
+                                            <circle cx="15" cy="18" r="1.5"></circle>
+                                        </svg>
+                                    </span>
+                                    <span id="drag-label-guest1">🎟️ Guest 1</span>
+                                </div>
+                                <div class="zone-quick-actions" aria-label="Keyboard seating assignment for Guest 1">
+                                    <button type="button" class="zone-move-btn" data-move-to="front" title="Move to Front">F</button>
+                                    <button type="button" class="zone-move-btn" data-move-to="middle" title="Move to Middle">M</button>
+                                    <button type="button" class="zone-move-btn" data-move-to="back" title="Move to Back">B</button>
+                                </div>
+                            </div>
+
+                            <div class="drag-item" draggable="true" data-guest-id="guest2" id="drag-guest2">
+                                <div class="drag-item-label">
+                                    <span class="drag-handle" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <circle cx="9" cy="6" r="1.5"></circle>
+                                            <circle cx="15" cy="6" r="1.5"></circle>
+                                            <circle cx="9" cy="12" r="1.5"></circle>
+                                            <circle cx="15" cy="12" r="1.5"></circle>
+                                            <circle cx="9" cy="18" r="1.5"></circle>
+                                            <circle cx="15" cy="18" r="1.5"></circle>
+                                        </svg>
+                                    </span>
+                                    <span id="drag-label-guest2">🎟️ Guest 2</span>
+                                </div>
+                                <div class="zone-quick-actions" aria-label="Keyboard seating assignment for Guest 2">
+                                    <button type="button" class="zone-move-btn" data-move-to="front" title="Move to Front">F</button>
+                                    <button type="button" class="zone-move-btn" data-move-to="middle" title="Move to Middle">M</button>
+                                    <button type="button" class="zone-move-btn" data-move-to="back" title="Move to Back">B</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="drop-zones">
+                        <div class="drop-zone auditorium-zone" id="zone-front" data-zone="front" data-zone-name="Front Section (Graduates)">
+                            <p>Front Section</p>
+                            <small>Reserved near stage</small>
+                        </div>
+                        <div class="drop-zone auditorium-zone" id="zone-middle" data-zone="middle" data-zone-name="Middle Section (General)">
+                            <p>Middle Section</p>
+                            <small>Central auditorium view</small>
+                        </div>
+                        <div class="drop-zone auditorium-zone" id="zone-back" data-zone="back" data-zone-name="Back Section (Family Tier)">
+                            <p>Back Section</p>
+                            <small>Family &amp; guests area</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="portal-section" id="ceremonyguide">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">STEP 04</p>
+                    <h2>Ceremony Guide</h2>
+                    <p class="section-description">Review essential rules, search FAQs, and calculate your distance to the venue.</p>
+                </div>
+            </div>
+
+            <div class="guide-grid">
+                <div class="form-card">
+                    <div class="form-card-heading">
+                        <h3>Before the Ceremony</h3>
+                        <p>Keep these important instructions in mind.</p>
+                    </div>
+
+                    <ol class="guide-list">
+                        <li class="guide-item">
+                            <span>01</span>
+                            <p>Arrive at the venue according to the reporting schedule. <mark>Doors close promptly at 9:15 AM</mark>.</p>
+                        </li>
+                        <li class="guide-item">
+                            <span>02</span>
+                            <p>Carry your university <abbr title="Identification">ID</abbr> card, digital convocation pass, and government photo ID.</p>
+                        </li>
+                        <li class="guide-item">
+                            <span>03</span>
+                            <p>Collect and wear your convocation robe and hood as formally instructed.</p>
+                        </li>
+                        <li class="guide-item">
+                            <span>04</span>
+                            <p>Follow directions from university marshals and faculty stewards during the procession.</p>
+                        </li>
+                    </ol>
+                </div>
+
+                <div class="form-card" id="protocol-card">
+                    <div class="form-card-heading">
+                        <h3>Ceremony Protocol</h3>
+                        <p>Code of conduct &amp; readiness confirmation.</p>
+                    </div>
+                    <div class="schedule-placeholder">
+                        <h3>Decorum &amp; Etiquette</h3>
+                        <p>Please keep mobile phones on silent mode throughout the formal conferral. Audience members should remain seated during degree presentations.</p>
+                    </div>
+
+                    <div class="protocol-ack-box">
+                        <div class="attendance-option">
+                            <input type="checkbox" id="protocol-read-check">
+                            <label for="protocol-read-check">I have read and agree to follow all ceremony instructions and decorum guidelines.</label>
+                        </div>
+                        <button type="button" class="primary-button" id="btn-acknowledge-guide">Acknowledge Guidelines</button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="form-card faq-section" id="faq-section">
+                <div class="form-card-heading media-header-row">
+                    <div>
+                        <h3>Frequently Asked Questions</h3>
+                        <p>Click to expand answers or filter by keyword</p>
+                    </div>
+                    <div class="search-box">
+                        <label for="faq-search" class="sr-only">Filter FAQs</label>
+                        <input type="search" id="faq-search" placeholder="Filter questions..." autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                        <span>What should I wear under the robe?</span>
+                        <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+                        <p>Formal attire is recommended. Men should wear a formal shirt and trousers; women should wear a formal suit or saree.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                        <span>Can I bring children to the ceremony?</span>
+                        <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+                        <p>Children below 5 years are not recommended due to the formal nature of the event. Each guest pass is valid for one person.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                        <span>What if I cannot attend the ceremony?</span>
+                        <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+                        <p>You can apply for an in-absentia degree. Contact the Student Services office at least 2 weeks before the ceremony.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+                        <span>Will photography be allowed during the ceremony?</span>
+                        <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+                        <p>Professional photographers will be arranged by the university. Personal photography is allowed in designated campus areas only.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button type="button" class="faq-question" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+                        <span>How do I return the robe after the ceremony?</span>
+                        <svg class="chevron-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5">
+                        <p>Robes must be returned to the Student Services Center within 3 days of the ceremony. Your security deposit will be refunded upon return.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="form-card geolocation-section" id="geolocation-section">
+                <div class="form-card-heading">
+                    <h3>Find Your Way</h3>
+                    <p>Use browser Geolocation API to compute real-time distance to Shanti Devi Mittal Auditorium</p>
+                </div>
+                <div class="geo-content">
+                    <div class="geo-actions">
+                        <button class="geo-button" id="geolocation-btn" type="button">
+                            <svg class="geo-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Get My Location &amp; Distance</span>
+                        </button>
+                        <button class="secondary-button" id="geo-sample-btn" type="button">Simulate Campus Gate</button>
+                    </div>
+
+                    <div class="geo-result" id="geo-result" aria-live="polite">
+                        <dl class="geo-details-list">
+                            <dt>Venue Location:</dt>
+                            <dd>University Auditorium (Shanti Devi Mittal Auditorium), Phagwara</dd>
+                            <dt>Geographic Coordinates:</dt>
+                            <dd>31.2536° N, 75.7037° E</dd>
+                            <dt>Campus Transit:</dt>
+                            <dd>Shuttle service operates every 10 minutes from Main Gate</dd>
+                        </dl>
+                    </div>
+
+                    <figure class="venue-map">
+                        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=75.6937%2C31.2466%2C75.7137%2C31.2606&amp;layer=mapnik&amp;marker=31.2536%2C75.7037" title="University Auditorium Venue Map" loading="lazy"></iframe>
+                        <figcaption>Shanti Devi Mittal Auditorium — Convocation Venue Map</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="portal-section" id="myapplication">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FINAL STEP</p>
+                    <h2>My Application</h2>
+                    <p class="section-description">Review your checklist, preview your Digital Convocation Pass, and finalize your submission.</p>
+                </div>
+            </div>
+
+            <div class="application-grid">
+                <div class="form-card">
+                    <div class="form-card-heading">
+                        <h3>Application Summary</h3>
+                        <p>Your convocation registration checklist.</p>
+                    </div>
+
+                    <div class="application-list">
+                        <div class="application-row">
+                            <div>
+                                <h3>Graduate Registration</h3>
+                                <p>Student and academic information</p>
+                            </div>
+                            <span class="status status-pending" id="registrationstatus" data-status="pending">Pending</span>
+                        </div>
+
+                        <div class="application-row">
+                            <div>
+                                <h3>Robe Collection</h3>
+                                <p>Robe size, trim, and deposit details</p>
+                            </div>
+                            <span class="status status-pending" id="robestatus" data-status="pending">Pending</span>
+                        </div>
+
+                        <div class="application-row">
+                            <div>
+                                <h3>Guest Passes</h3>
+                                <p>Guest invitation &amp; seating zone request</p>
+                            </div>
+                            <span class="status status-pending" id="gueststatus" data-status="pending">Pending</span>
+                        </div>
+
+                        <div class="application-row">
+                            <div>
+                                <h3>Ceremony Guide</h3>
+                                <p>Review &amp; acknowledge ceremony protocol</p>
+                            </div>
+                            <span class="status status-pending" id="ceremonystatus" data-status="pending">Pending</span>
+                        </div>
+                    </div>
+
+                    <div class="submit-area">
+                        <p>Verify every item before final submission. You can print your pass once all steps are complete.</p>
+                        <div class="submit-buttons">
+                            <button type="button" class="ghost-button" id="reset-portal-btn">Reset Data</button>
+                            <button type="button" class="secondary-button" id="print-pass-btn">Print Pass</button>
+                            <button type="button" class="primary-button" id="submitapplication">Submit Application</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <article class="digital-pass-card" id="digital-pass-card" aria-label="Digital Convocation Pass Preview">
+                    <div class="pass-header">
+                        <div>
+                            <p class="eyebrow">OFFICIAL ADMIT PASS</p>
+                            <h3>CONVOCA · 2027</h3>
+                        </div>
+                        
+                        <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                            <circle cx="24" cy="24" r="20" stroke-dasharray="4 3"></circle>
+                            <polygon points="24 12 36 18 24 24 12 18 24 12"></polygon>
+                            <path d="M17 21v6c0 2 3 4 7 4s7-2 7-4v-6"></path>
+                        </svg>
+                    </div>
+
+                    <dl class="pass-details-grid">
+                        <div>
+                            <dt>Graduate Name</dt>
+                            <dd id="pass-name">Not Registered Yet</dd>
+                        </div>
+                        <div>
+                            <dt>Registration No.</dt>
+                            <dd id="pass-regno">—</dd>
+                        </div>
+                        <div>
+                            <dt>Programme</dt>
+                            <dd id="pass-programme">—</dd>
+                        </div>
+                        <div>
+                            <dt>Honours / CGPA</dt>
+                            <dd id="pass-cgpa">—</dd>
+                        </div>
+                        <div>
+                            <dt>Regalia Size &amp; Trim</dt>
+                            <dd id="pass-robe">Pending</dd>
+                        </div>
+                        <div>
+                            <dt>Guest Passes</dt>
+                            <dd id="pass-guests">0 Issued</dd>
+                        </div>
+                        <div>
+                            <dt>Seating Zones</dt>
+                            <dd id="pass-seating">Unassigned</dd>
+                        </div>
+                        <div>
+                            <dt>Pass Status</dt>
+                            <dd id="pass-status">Draft</dd>
+                        </div>
+                    </dl>
+
+                    <div class="pass-footer">
+                        <span id="pass-id-code">ID: CONVOCA-PENDING</span>
+                        <span>March 15, 2027 · 08:00 AM</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        
+        <div class="toast-container" id="toast-container" aria-live="assertive"></div>
+
+        
+        <div class="modal-backdrop" id="shortcuts-modal" role="dialog" aria-modal="true" aria-labelledby="shortcuts-title" hidden>
+            <div class="modal-card">
+                <div class="modal-header">
+                    <h3 id="shortcuts-title">Keyboard Shortcuts &amp; Accessibility</h3>
+                    <button type="button" class="modal-close" id="close-shortcuts-btn" aria-label="Close shortcuts dialog">&times;</button>
+                </div>
+                <ul class="shortcuts-list">
+                    <li><kbd>?</kbd> <span>Toggle this shortcuts guide</span></li>
+                    <li><kbd>Esc</kbd> <span>Close dialogs, mobile menu, or notifications</span></li>
+                    <li><kbd>Alt</kbd> + <kbd>T</kbd> <span>Toggle Light / Dark theme</span></li>
+                    <li><kbd>1</kbd> – <kbd>5</kbd> <span>Jump to Dashboard, Registration, Robe, Guests, or Guide</span></li>
+                    <li><kbd>Tab</kbd> / <kbd>Enter</kbd> <span>Navigate interactive controls, schedule rows &amp; seating buttons</span></li>
+                </ul>
+            </div>
+        </div>
+
+        
+        <footer class="footer" role="contentinfo">
+            <div class="footer-brand">CONVOCA</div>
+            <p>Celebrating achievements, welcoming new beginnings.</p>
+            <p><small>&copy; 2027 Convocation Portal · Built with HTML5, CSS3 &amp; ES6 JavaScript (CSE326).</small></p>
+        </footer>
+    </main>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
