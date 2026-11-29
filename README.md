@@ -28,4 +28,4 @@ CONVOCA is an interactive web-based portal designed to make the university convo
 [View Source Code](https://github.com/itsamesanya/convoca-lpu)
 
 ## Author
-**srijan sanya**
+**srijan sanya, varun chaudhary, anuj chib**
