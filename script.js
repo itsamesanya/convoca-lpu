@@ -1,27 +1,7 @@
 'use strict';
 
-/**
- * ==============================================================================
- * CONVOCA - Interactive Convocation Portal Engine
- * Course: CSE326 Internet Programming (Units IV, V & VI)
- *
- * Syllabus Concepts Demonstrated:
- * - Unit IV: Variables (const/let), Data Types, Operators & Expressions,
- *   Strings & Methods, Numbers & Booleans, Conditionals, Functions & Arrow
- *   Functions, Scope & Closures, Arrays & Objects.
- * - Unit V: Loops (for, while, for...of, for...in, forEach), Higher-Order &
- *   Callback Functions, DOM Selection/Manipulation, Event Handling & Delegation,
- *   Accessibility Practices, Form Validation & RegExp, Date & Time Handling,
- *   Audio & Video Events, Web Storage API (localStorage & sessionStorage),
- *   Fetch API & JSON, Geolocation API, Drag and Drop API.
- * - Unit VI: Error Handling (try/catch), Modular Code Organization, Performance
- *   (debounce, throttle, DocumentFragment).
- * ==============================================================================
- */
 
-// ==============================================================================
-// 1. APPLICATION CONFIGURATION & STATE
-// ==============================================================================
+
 
 const APP_CONFIG = Object.freeze({
   convocationDate: new Date('2027-03-15T10:00:00'),
@@ -103,13 +83,7 @@ let appState = {
 };
 
 
-// ==============================================================================
-// 2. CLOSURES, HIGHER-ORDER FUNCTIONS & PURE HELPERS
-// ==============================================================================
 
-/**
- * CLOSURE #1: createCounter
- */
 function createCounter(initialValue = 0) {
   let privateCount = initialValue;
 
@@ -130,9 +104,7 @@ function createCounter(initialValue = 0) {
   };
 }
 
-/**
- * CLOSURE #2: createCountdown
- */
+
 function createCountdown(targetDate) {
   const targetTime = targetDate.getTime();
 
@@ -153,9 +125,7 @@ function createCountdown(targetDate) {
   };
 }
 
-/**
- * CLOSURE #3: createToastManager
- */
+
 function createToastManager() {
   let toastIdCounter = 0;
   const activeAlerts = new Map();
@@ -248,9 +218,7 @@ function createToastManager() {
 
 const toastManager = createToastManager();
 
-/**
- * HIGHER-ORDER FUNCTION #1: debounce
- */
+
 function debounce(func, delayMs = 250) {
   let timerId = null;
 
@@ -264,9 +232,7 @@ function debounce(func, delayMs = 250) {
   };
 }
 
-/**
- * HIGHER-ORDER FUNCTION #2: throttle
- */
+
 function throttle(func, limitMs = 120) {
   let lastCall = 0;
   let timeoutId = null;
@@ -292,9 +258,7 @@ function throttle(func, limitMs = 120) {
   };
 }
 
-/**
- * HIGHER-ORDER FUNCTION #3: createFieldValidator
- */
+
 function createFieldValidator(regex, errorMessage, customCheck = null) {
   return (value) => {
     const trimmed = typeof value === 'string' ? value.trim() : '';
@@ -373,9 +337,6 @@ function readFromStorage(key, fallback = null) {
 }
 
 
-// ==============================================================================
-// 3. THEME TOGGLE & PROFILE HEADER
-// ==============================================================================
 
 function applyTheme(theme) {
   document.documentElement.setAttribute('data-theme', theme);
@@ -436,9 +397,6 @@ function updateProfileHeader(data) {
 }
 
 
-// ==============================================================================
-// 4. HAMBURGER MENU & NAVIGATION SCROLL SPY
-// ==============================================================================
 
 function initHamburger() {
   const hamburgerBtn = document.getElementById('hamburger-btn');
@@ -529,9 +487,6 @@ function initNavigation() {
 }
 
 
-// ==============================================================================
-// 5. DYNAMIC GREETING, HERO TYPING & COUNTDOWN
-// ==============================================================================
 
 function initGreeting() {
   const greetingElement = document.getElementById('greeting-text');
@@ -628,9 +583,6 @@ function initCountdown() {
 }
 
 
-// ==============================================================================
-// 6. FETCH ANNOUNCEMENTS, FILTERS & SEARCH
-// ==============================================================================
 
 function fetchAnnouncements() {
   const container = document.getElementById('announcement-list');
@@ -774,9 +726,7 @@ function initAnnouncementControls() {
 }
 
 
-// ==============================================================================
-// 7. INTERACTIVE CEREMONY SCHEDULE TABLE (Unit II & V)
-// ==============================================================================
+
 
 function initScheduleTable() {
   const table = document.getElementById('schedule-table');
@@ -846,9 +796,7 @@ function initScheduleTable() {
 }
 
 
-// ==============================================================================
-// 8. FORM VALIDATION & GRADUATE REGISTRATION (RegExp, HOF, Web Storage)
-// ==============================================================================
+
 
 const FORM_VALIDATORS = {
   studentname: createFieldValidator(
@@ -1161,9 +1109,7 @@ function initRobe() {
 }
 
 
-// ==============================================================================
-// 10. GUEST PASSES & HTML5 DRAG-AND-DROP SEATING ALLOCATOR
-// ==============================================================================
+
 
 function renderGuestInputs(count, savedDetails = []) {
   const container = document.getElementById('guest-names-container');
@@ -1362,9 +1308,7 @@ function initDragAndDrop() {
 }
 
 
-// ==============================================================================
-// 11. AUDIO & VIDEO MULTIMEDIA EVENTS (Unit V)
-// ==============================================================================
+
 
 function initAudioPlayer() {
   const audio = document.getElementById('audio-element');
@@ -1490,9 +1434,7 @@ function initVideoPlayer() {
 }
 
 
-// ==============================================================================
-// 12. CEREMONY GUIDE, FAQ SEARCH & ACCORDION, GEOLOCATION
-// ==============================================================================
+
 
 function initCeremonyGuide() {
   const checkBox = document.getElementById('protocol-read-check');
@@ -1665,9 +1607,6 @@ function initGeolocation() {
 }
 
 
-// ==============================================================================
-// 13. PROGRESS TRACKER, DIGITAL CONVOCATION PASS & SUBMISSION
-// ==============================================================================
 
 function updateDigitalPass() {
   const reg = appState.registration.data;
@@ -1897,9 +1836,6 @@ function initApplicationSubmit() {
 }
 
 
-// ==============================================================================
-// 14. RESTORE PERSISTED WEB STORAGE STATE
-// ==============================================================================
 
 function restoreFromStorage() {
   // 1. Registration
@@ -2021,9 +1957,6 @@ function restoreFromStorage() {
 }
 
 
-// ==============================================================================
-// 15. KEYBOARD SHORTCUTS & ACCESSIBILITY MODAL
-// ==============================================================================
 
 function initKeyboardNav() {
   const modal = document.getElementById('shortcuts-modal');
@@ -2093,9 +2026,6 @@ function initKeyboardNav() {
 }
 
 
-// ==============================================================================
-// 16. SYLLABUS COMPLIANCE VERIFICATION & BOOTSTRAP
-// ==============================================================================
 
 function demonstrateSyllabusCompliance() {
   console.group('CSE326 Unit IV & V Syllabus Compliance');
